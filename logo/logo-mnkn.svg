@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-labelledby="t">
+  <title id="t">M.N.K.N monogram</title>
+  <!--
+    M.N.K.N monogram, square 1:1.
+    Concept: one ligature built on five evenly spaced stems, | V | \ | < | \ |
+    M shares its last stem with N, N shares its last stem with K, and K's arms
+    close on the first stem of the final N. Thick and thin strokes follow
+    classic high-contrast lettering: falling diagonals are thick, rising ones thin.
+  -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="75%">
+      <stop offset="0" stop-color="#0E1A38"/>
+      <stop offset=".55" stop-color="#081128"/>
+      <stop offset="1" stop-color="#040814"/>
+    </radialGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="220" y1="140" x2="780" y2="860">
+      <stop offset="0" stop-color="#8A6A2F"/>
+      <stop offset=".22" stop-color="#E6C66A"/>
+      <stop offset=".42" stop-color="#FFF1B8"/>
+      <stop offset=".58" stop-color="#D4AF37"/>
+      <stop offset=".8" stop-color="#9C7629"/>
+      <stop offset="1" stop-color="#EFD487"/>
+    </linearGradient>
+    <clipPath id="band"><rect x="220" y="290" width="560" height="300"/></clipPath>
+    <clipPath id="karms"><rect x="496.5" y="290" width="160" height="300"/></clipPath>
+  </defs>
+
+  <!-- Background (delete this line for a transparent logo) -->
+  <rect width="1000" height="1000" fill="url(#bg)"/>
+
+  <g fill="none" stroke="url(#gold)" stroke-linecap="butt" stroke-linejoin="miter">
+    <!-- Double ring -->
+    <circle cx="500" cy="440" r="318" stroke-width="3"/>
+    <circle cx="500" cy="440" r="304" stroke-width="1"/>
+
+    <!-- Ligature, trimmed to a clean top and bottom line -->
+    <g clip-path="url(#band)">
+      <!-- five hairline stems -->
+      <path stroke-width="7" d="M260 260V620M380 260V620M500 260V620M620 260V620M740 260V620"/>
+      <!-- M -->
+      <path stroke-width="26" d="M265.1 260L321.7 620"/>
+      <path stroke-width="7" d="M382 260L316.6 620"/>
+      <!-- N -->
+      <path stroke-width="26" d="M380.6 260L499.4 620"/>
+      <!-- K (arms trimmed so they start cleanly at the stem) -->
+      <g clip-path="url(#karms)">
+        <path stroke-width="7" d="M490 453L639.8 260"/>
+        <path stroke-width="26" d="M486 419L628.2 620"/>
+      </g>
+      <!-- N -->
+      <path stroke-width="26" d="M620.6 260L739.4 620"/>
+    </g>
+
+    <!-- Wordmark: M.N.K.N -->
+    <path stroke-width="3" d="M379 842V806L395 842L411 806V842M455 842V806L481 842V806M525 806V842M549 806L527 826M532 822L551 842M595 842V806L621 842V806"/>
+  </g>
+  <g fill="url(#gold)">
+    <circle cx="433" cy="840" r="2.8"/>
+    <circle cx="503" cy="840" r="2.8"/>
+    <circle cx="573" cy="840" r="2.8"/>
+  </g>
+</svg>
